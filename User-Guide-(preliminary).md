@@ -82,6 +82,10 @@ Users who register with MSPARP will have a unique username. This will come with 
 
 /ban <username> - bans another user from the chat
 
+/set password on <password> - allows you to create a password for the group
+
+/set password off - turns off the password for the group
+
 /set anon off - prevents unregistered users from joining the chat
 
 /set anon on - allows unregistered users into the chat (default is on)
