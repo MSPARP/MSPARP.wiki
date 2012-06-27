@@ -30,8 +30,9 @@ To start YOUR VERY OWN GROUP CHAT, all you need to do is CREATE A URL for it. UR
 
 For example, your group chat could be called http://www.msparp.com/chat/penguin or http://www.msparp.com/chat/icannotfindthepumpkin413 
 
-At present there is NO WAY to MODERATE GROUP CHATS. We will be IMPLEMENTING THIS in the FUTURE. 
+## Moderating Group Chats
 
+The first person to enter or create a group chat becomes the chat's MODERATOR. A MODERATOR has special abilities to give other users MOD POWERS or SILENCE THEM. Moderators names appear ITALICIZED in the USER LIST. If you are a mod, you can MOD ANOTHER USER or SILENCE THEM by click on the USER'S NAME in the USER LIST. 
 
 
 These next sections don't need to be added until we have these features working.
