@@ -24,6 +24,10 @@ On MSPARP you have the option to chat with anyone at random or ONLY SEARCH FOR S
 
 The SAVE INFO BUTTON is for when you want to save your CHARACTER INFORMATION before you enter a GROUP CHAT. It will also allow you to SWITCH CHARACTERS from the main page. You do not have to leave a chat in order to use it. If you are already in a chat (one-on-one or group), then open a new tab, go to http://www.msparp.com/, select a different character to roleplay as or change your settings/quirks and then click SAVE INFO BUTTON. Your text color and acronym will automatically change in the chat window, but you will have to refresh for the quirk to take effect. 
 
+## Disconnecting from a chat
+
+At present, the only way to DISCONNECT from a chat is to push the BACK BUTTON on your BROWSER. You will then receive a MESSAGE asking if you're sure whether or not you want to LEAVE THE PAGE. We will make display of this message OPTIONAL in the FUTURE.
+
 ## Group chats
 
 To start YOUR VERY OWN GROUP CHAT, all you need to do is CREATE A URL for it. URLs are formatted like so: http://www.msparp.com/chat/a-string-of-letters-and-numbers-here and instead of writing a-string-of-letters-and-numbers-here, you would just put a string of letters and numbers, without spaces. 
