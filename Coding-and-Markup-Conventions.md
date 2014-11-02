@@ -45,6 +45,9 @@ With larger stylesheets it's best to put it into sections and have a table of co
 
 This is one Mystic Dragonfly did on his placement year: http://www.greatbritishlife.co.uk/cmlink/national_gbl_stylesheet_refactored_240614_1106_7_41166 (take particular note of line 3558 and lines 3561-3752).
 
+Some Useful links: 
+* http://caniuse.com/
+* http://www.w3schools.com/css/css_intro.asp
 # HTML
 
 still to come
