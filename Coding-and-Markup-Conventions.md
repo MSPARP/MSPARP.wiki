@@ -1,3 +1,5 @@
+# Python
+
 Python has the python style guide, or pep8: http://legacy.python.org/dev/peps/pep-0008/
 
 tldr:
@@ -22,6 +24,8 @@ https://bitbucket.org/charat/charat2/src/025eac396bf01db9f1e27873838d55982fa9387
 
 As a general rule, if a variable name is less than 30 characters long, don't abbreviate it
 
+# Javascript
+
 For javascript, use tabs instead of spaces.
 
 Also i often use lower_case_with_underscores in my html, javascript and css rather than the traditional camelCase for consistency with the back end
@@ -32,3 +36,15 @@ Ideally you should be putting as little as possible into the global scope, that 
 
 Use ===, !== etc rather than == and !=
 The former doesn't do type casting and the latter does
+
+# CSS
+
+CSS is generally better than javascript and stuff in terms of being organised, but only because there's usually less of it.
+
+With larger stylesheets it's best to put it into sections and have a table of contents at the start so everyone knows where everything is.
+
+This is one Mystic Dragonfly did on his placement year: http://www.greatbritishlife.co.uk/cmlink/national_gbl_stylesheet_refactored_240614_1106_7_41166 (take particular note of line 3558 and lines 3561-3752).
+
+# HTML
+
+still to come
