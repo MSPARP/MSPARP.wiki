@@ -6,8 +6,10 @@ tldr:
 * whitespace around operators (eg. 4 + 3 not 4+3)
 * name variables in lower_case_with_underscores
 
-It doesn't say anything about single quotes vs double quotes but the charat2 code uses double quotes, so let's stay consistent with that. The python guide says limit line lengths to 80 characters but that's kinda difficult sometimes so let's generally aim for 100.
-'
+It doesn't say anything about single quotes vs double quotes but the charat2 code uses double quotes, so let's stay consistent with that. 
+
+The python guide says limit line lengths to 80 characters but that's kinda difficult sometimes so let's generally aim for 100.
+
 The most important thing about variable names is that being descriptive is more important than being concise
 
 Do not, for example, do this: https://github.com/MSPARP/MSPARP/blob/master/static/js/chat.js#L165
