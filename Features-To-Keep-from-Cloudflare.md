@@ -1,1 +1,3 @@
-Add things here plz.
+* Minification of Javascript and CSS
+
+Add moar things here plz.
