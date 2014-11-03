@@ -21,7 +21,7 @@ Filter Chat
 Character Select
 -add all characters
 -customizable dropdown list
-
+-make a character for different types of OC's (i.e. fantroll, fankid, fancherub, etc)
 Typing quirks
 -Prefix
 -Suffix
