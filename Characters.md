@@ -1,32 +1,45 @@
-## B1
+## Humans
 
 * John Egbert
 * Rose Lalonde
 * Dave Strider
 * Jade Harley
+
+## Guardians
+
 * Dad Egbert
 * Nanna Egbert
 * Mom Lalonde
 * Bro Strider
 * Grandpa Harley
 * Bec
+
+## Exiles
+
 * Wayward Vagabond
 * Parcel Mistress
 * Aimless Renegade
+
+## Monarchs
+
 * White Queen
 * White King
 * Black King
 * Black Queen
+
+## Agents of Derse
+
 * Jack Noir
 * Draconian Dignitary
 * Hegemonic Brute
 * Courtyard Droll
-* Nannasprite
-* Jaspersprite
-* Crowsprite
-* Calsprite
-* Davesprite
-* Jadesprite
+
+## Sprites
+
+
+# Unsorted
+
+## B1
 * Secret Wizard
 * Crumplehat
 * Casey
