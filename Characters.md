@@ -29,6 +29,44 @@
 * Lil' Hal/AR
 * Jake English
 
+## Trolls (post-scratch)
+
+* Aradia Megido (alive)
+* Aradia Megido (dead)
+* Aradiabot
+* Tavros Nitram
+* Sollux Captor
+* Karkat Vantas
+* Nepeta Leijon
+* Kanaya Maryam
+* Terezi Pyrope
+* Vriska Serket
+* Equius Zahhak
+* Gamzee Makara (stoned)
+* Gamzee Makara (sober)
+* Eridan Ampora
+* Feferi Peixes
+
+## Trolls (pre-scratch)
+
+* Damara Megido
+* Rufioh Nitram
+* Mituna Captor
+* Kankri Vantas
+* Meulin Leijon
+* Porrim Maryam
+* Latula Pyrope
+* Aranea Serket
+* Horuss Zahhak
+* Kurloz Makara
+* Cronus Ampora
+* Meenah Peixes
+
+## Cherubs
+
+* Calliope
+* Caliborn
+
 ## Guardians
 
 * Dad Egbert
@@ -43,6 +81,50 @@
 * Post-scratch Dave Strider
 * Grandma English
 * God Cat
+
+## Ancestors (post-scratch)
+
+* The Handmaid
+* The Summoner
+* The Ψiioniic
+* The Helmsman
+* The Signless
+* The Sufferer
+* The Disciple
+* The Dolorosa
+* Neophyte Redglare
+* Marquise Spinneret Mindfang
+* E%ecutor Darkleer
+* The Grand Highblood
+* Orphaner Dualscar
+* Her Imperious Condescention
+
+## Ancestors (pre-scratch)
+
+* Pre-scratch Aradia Megido
+* Pre-scratch Tavros Nitram
+* Pre-scratch Sollux Captor
+* Pre-scratch Karkat Vantas
+* Pre-scratch Nepeta Leijon
+* Pre-scratch Kanaya Maryam
+* Pre-scratch Terezi Pyrope
+* Pre-scratch Vriska Serket
+* Pre-scratch Equius Zahhak
+* Pre-scratch Gamzee Makara
+* Pre-scratch Eridan Ampora
+* Pre-scratch Feferi Peixes
+
+## Sprites
+
+* Nannasprite
+* Jaspersprite
+* Davesprite
+* Jadesprite
+* Tavrisprite
+* Fefetasprite
+* Erisolsprite
+* Arquiusprite
+* Aradiasprite
 
 ## Exiles
 
@@ -63,116 +145,6 @@
 * Draconian Dignitary
 * Hegemonic Brute
 * Courtyard Droll
-
-## Sprites
-
-* Nannasprite
-* Jaspersprite
-* Davesprite
-* Jadesprite
-* Tavrisprite
-* Fefetasprite
-* Erisolsprite
-* Arquiusprite
-* Aradiasprite
-
-## Consorts
-
-* Secret Wizard
-* Crumplehat
-* Casey
-* Salamander
-* Turtle
-* Crocodile
-* Iguana
-
-## Robots
-
-* Brobot
-* Lil' Seb
-* Sawtooth
-* Squarewave
-
-## Trolls (post-scratch)
-
-* Aradia Megido (alive)
-* Aradia Megido (dead)
-* Aradiabot
-* Tavros Nitram
-* Sollux Captor
-* Karkat Vantas
-* Nepeta Leijon
-* Kanaya Maryam
-* Terezi Pyrope
-* Vriska Serket
-* Equius Zahhak
-* Gamzee Makara (stoned)
-* Gamzee Makara (sober)
-* Eridan Ampora
-* Feferi Peixes
-
-## Lusii
-
-* Rammom
-* Tinkerbull
-* Bicyclops
-* Crabdad
-* Pounce de Leon
-* Mother Grub
-* Dragonmom
-* Spidermom
-* Aurthour
-* Goatdad
-* Seahorsedad
-* Gl'bgolyb
-* Pyralspite
-
-## Ancestors (post-scratch)
-
-* The Handmaid
-* The Summoner
-* The Ψiioniic
-* The Helmsman
-* The Signless
-* The Sufferer
-* The Disciple
-* The Dolorosa
-* Neophyte Redglare
-* Marquise Spinneret Mindfang
-* E%ecutor Darkleer
-* The Grand Highblood
-* Orphaner Dualscar
-* Her Imperious Condescention
-
-## Trolls (pre-scratch)
-
-* Damara Megido
-* Rufioh Nitram
-* Mituna Captor
-* Kankri Vantas
-* Meulin Leijon
-* Porrim Maryam
-* Latula Pyrope
-* Aranea Serket
-* Horuss Zahhak
-* Kurloz Makara
-* Cronus Ampora
-* Meenah Peixes
-
-## Ancestors (pre-scratch)
-
-* Pre-scratch Aradia Megido
-* Pre-scratch Tavros Nitram
-* Pre-scratch Sollux Captor
-* Pre-scratch Karkat Vantas
-* Pre-scratch Nepeta Leijon
-* Pre-scratch Kanaya Maryam
-* Pre-scratch Terezi Pyrope
-* Pre-scratch Vriska Serket
-* Pre-scratch Equius Zahhak
-* Pre-scratch Gamzee Makara
-* Pre-scratch Eridan Ampora
-* Pre-scratch Feferi Peixes
 
 ## Midnight Crew
 
@@ -201,10 +173,39 @@
 * Quarters
 * Cans
 
-## Cherubs
+## Consorts
 
-* Calliope
-* Caliborn
+* Secret Wizard
+* Crumplehat
+* Casey
+* Salamander
+* Turtle
+* Crocodile
+* Iguana
+
+## Robots
+
+* Brobot
+* Lil' Seb
+* Sawtooth
+* Squarewave
+
+## Lusii
+
+* Rammom
+* Tinkerbull
+* Bicyclops
+* Crabdad
+* Pounce de Leon
+* Mother Grub
+* Dragonmom
+* Spidermom
+* Aurthour
+* Goatdad
+* Seahorsedad
+* Gl'bgolyb
+* Pyralspite
+
 
 ## Original characters
 
