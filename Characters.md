@@ -1,203 +1,203 @@
-# Characters
+## B1
 
-* Aimless Renegade
-* Andrew Hussie
-* Aradia Megido (alive)
-* Aradia Megido (dead)
-* Aradiabot
-* Aradiasprite
-* Aranea Serket
-* Arquiusprite
-* Aurthour
-* Autoresponder
+* John Egbert
+* Rose Lalonde
+* Dave Strider
+* Jade Harley
+* Dad Egbert
+* Nanna Egbert
+* Mom Lalonde
+* Bro Strider
+* Grandpa Harley
 * Bec
-* Bicyclops
-* Biscuits
+* Wayward Vagabond
+* Parcel Mistress
+* Aimless Renegade
+* White Queen
+* White King
 * Black King
 * Black Queen
-* Bro Strider
-* Brobot
-* Caliborn
-* Calliope
-* Calsprite
-* Cans
-* Casey
-* Clover
-* Clubs Deuce
-* Colonel Sassacre
-* Command prompt
-* Courtyard Droll
-* Crabdad
-* Crocodile
-* Cronus Ampora
-* Crowbar
-* Crowsprite
-* Crumplehat
-* Dad Crocker
-* Dad Egbert
-* Damara Megido
-* Dave Strider
-* Davesprite
-* Diamonds Droog
-* Die
-* Dirk Strider
-* Doc Scratch
-* Doze
-* Draconian Dignitary
-* Dragonmom
-* E%ecutor Darkleer
-* Eggs
-* Equius Zahhak
-* Equiusprite
-* Eridan Ampora
-* Erisolsprite
-* Fedorafreak
-* Feferi Peixes
-* Fefetasprite
-* Fin
-* Frogsprite
-* Gamzee Makara (sober)
-* Gamzee Makara (stoned)
-* Gl'bgolyb
-* Goatdad
-* God Cat
-* Grandma English
-* Grandpa Harley
-* Halley
-* Hearts Boxcars
-* Hegemonic Brute
-* Her Imperious Condescention
-* His Honorable Tyranny
-* Horuss Zahhak
-* Iguana
-* Itchy
 * Jack Noir
-* Jade Harley
-* Jadesprite
-* Jake English
-* Jane Crocker
-* Jaspersprite
-* John Egbert
-* Kanaya Maryam
-* Kankri Vantas
-* Karkat Vantas
-* Kurloz Makara
-* Latula Pyrope
-* Lil' Cal
-* Lil' Seb
-* Lord English
-* Maplehoof
-* Marquise Spinneret Mindfang
-* Matchsticks
-* Meenah Peixes
-* Meulin Leijon
-* Mituna Captor
-* Mom Lalonde
-* Mother Grub
-* Ms Paint
-* MSPA Reader
-* Nanna Egbert
+* Draconian Dignitary
+* Hegemonic Brute
+* Courtyard Droll
 * Nannasprite
-* Neophyte Redglare
-* Nepeta Leijon
-* OC - Fancherub
-* OC - Fankid
-* OC - Fansquiddle
-* OC - Fantroll
-* OC - Other
-* Orphaner Dualscar
-* Other (canon)
-* Parcel Mistress
-* Poppop Crocker
-* Porrim Maryam
-* Post-scratch Dave Strider
-* Post-scratch Rose Lalonde
-* Pounce de Leon
-* Pre-scratch Aradia Megido
-* Pre-scratch Equius Zahhak
-* Pre-scratch Eridan Ampora
-* Pre-scratch Feferi Peixes
-* Pre-scratch Gamzee Makara
-* Pre-scratch Kanaya Maryam
-* Pre-scratch Karkat Vantas
-* Pre-scratch Nepeta Leijon
-* Pre-scratch Sollux Captor
-* Pre-scratch Tavros Nitram
-* Pre-scratch Terezi Pyrope
-* Pre-scratch Vriska Serket
-* Pyralspite
-* Quarters
-* Rammom
-* Rose Lalonde
-* Roxy Lalonde
-* Rufio
-* Rufioh Nitram
-* Salamander
-* Sawbuck
-* Sawtooth
-* Seahorsedad
+* Jaspersprite
+* Crowsprite
+* Calsprite
+* Davesprite
+* Jadesprite
 * Secret Wizard
+* Crumplehat
+* Casey
+* Vodka Mutini
+* Maplehoof
 * Serenity
-* Snowman
-* Sollux Captor
-* Spades Slick
-* Spidermom
-* Squarewave
-* Stitch
+* Colonel Sassacre
+* Fedorafreak
+* Halley
+* Lil' Cal
+* Salamander
+* Turtle
+* Crocodile
+* Iguana
+
+## B2
+
+* Jane Crocker
+* Roxy Lalonde
+* Dirk Strider
+* Jake English
+* Dad Crocker
+* Poppop Crocker
+* Post-scratch Rose Lalonde
+* Post-scratch Dave Strider
+* Grandma English
+* God Cat
 * Tavrisprite
+* Fefetasprite
+* Erisolsprite
+* Equiusprite
+* Arquiusprite
+* Brobot
+* Autoresponder
+* Lil' Seb
+* Sawtooth
+* Squarewave
+
+## A2
+
+* Aradia Megido (alive)
+* Aradia Megido (dead)
+* Aradiasprite
+* Aradiabot
 * Tavros Nitram
+* Sollux Captor
+* Karkat Vantas
+* Nepeta Leijon
+* Kanaya Maryam
 * Terezi Pyrope
-* The Disciple
-* The Dolorosa
-* The Grand Highblood
+* Vriska Serket
+* Equius Zahhak
+* Gamzee Makara (stoned)
+* Gamzee Makara (sober)
+* Eridan Ampora
+* Feferi Peixes
+* Rammom
+* Tinkerbull
+* Bicyclops
+* Crabdad
+* Pounce de Leon
+* Mother Grub
+* Dragonmom
+* Spidermom
+* Aurthour
+* Goatdad
+* Seahorsedad
+* Gl'bgolyb
+* Frogsprite
+* Pyralspite
 * The Handmaid
-* The Helmsman
-* The Imperial Drone
-* The Signless
-* The Sufferer
 * The Summoner
 * The Ψiioniic
-* Tinkerbull
+* The Helmsman
+* The Signless
+* The Sufferer
+* The Disciple
+* The Dolorosa
+* Neophyte Redglare
+* Marquise Spinneret Mindfang
+* E%ecutor Darkleer
+* The Grand Highblood
+* Orphaner Dualscar
+* Her Imperious Condescention
+* His Honorable Tyranny
+* The Imperial Drone
+
+## A1
+
+* Damara Megido
+* Rufioh Nitram
+* Mituna Captor
+* Kankri Vantas
+* Meulin Leijon
+* Porrim Maryam
+* Latula Pyrope
+* Aranea Serket
+* Horuss Zahhak
+* Kurloz Makara
+* Cronus Ampora
+* Meenah Peixes
+* Pre-scratch Aradia Megido
+* Pre-scratch Tavros Nitram
+* Pre-scratch Sollux Captor
+* Pre-scratch Karkat Vantas
+* Pre-scratch Nepeta Leijon
+* Pre-scratch Kanaya Maryam
+* Pre-scratch Terezi Pyrope
+* Pre-scratch Vriska Serket
+* Pre-scratch Equius Zahhak
+* Pre-scratch Gamzee Makara
+* Pre-scratch Eridan Ampora
+* Pre-scratch Feferi Peixes
+
+## Other
+
+* Spades Slick
+* Clubs Deuce
+* Diamonds Droog
+* Hearts Boxcars
+* Lord English
+* Doc Scratch
+* Itchy
+* Doze
 * Trace
-* Turtle
-* Vodka Mutini
-* Vriska Serket
-* Wayward Vagabond
-* White King
-* White Queen
+* Clover
+* Fin
+* Die
+* Crowbar
+* Snowman
+* Stitch
+* Sawbuck
+* Matchsticks
+* Eggs
+* Biscuits
+* Quarters
+* Cans
+* Calliope
+* Caliborn
+* Ms Paint
+* Andrew Hussie
+* MSPA Reader
+* Rufio
+* Command prompt
+* OC - Fankid
+* OC - Fantroll
+* OC - Fancherub
+* OC - Fansquiddle
+* OC - Other
+* Other (canon)
 
-# Groups
+## Problem Sleuth
 
-* Agents of Derse
-* Ancestors
-* Ancestors (post-scratch)
-* Aradia Megido (any)
-* Carapaces
-* Cherubs
-* Consorts
-* Dad (any)
-* Dersites
-* Exiles
-* First Guardians
-* Gamzee Makara (any)
-* Guardians
-* Guardians (post-scratch)
-* Guardians (pre-scratch)
-* Kids
-* Kids (post-scratch)
-* Kids (pre-scratch)
-* Lalondes
-* Lusii
-* Midnight Crew
-* Monarchs
-* Original characters
-* Prospitians
-* Robots
-* Sprites
-* Sprites (post-scratch)
-* Sprites (pre-scratch)
-* Striders
-* The Felt
-* Trolls
-* Trolls (post-scratch)
-* Trolls (pre-scratch)
+* Problem Sleuth
+* Hysterical Dame
+* Ace Dick
+* Fiesta Ace Dick
+* Zombie Ace Dick
+* Pickle Inspector
+* Godhead Pickle Inspector
+* Nervous Broad
+* Mobster Kingpin
+* Demonhead Mobster Kingpin
+* Madame Murel
+* Death
+* Honeybee Professor
+
+## Sweet Bro and Hella Jeff
+
+* Sweet Bro
+* Hella Jeff
+* Geromy
+* The Big Man
+* Barack Obana
