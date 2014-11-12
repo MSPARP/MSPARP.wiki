@@ -1,3 +1,22 @@
+## Special/other
+
+* Anonymous/other
+* Vodka Mutini
+* Maplehoof
+* Serenity
+* Colonel Sassacre
+* Fedorafreak
+* Halley
+* Lil' Cal
+* His Honorable Tyranny
+* The Imperial Drone
+* Ms Paint
+* Andrew Hussie
+* MSPA Reader
+* Rufio
+* Command prompt
+* Other (canon)
+
 ## Humans
 
 * John Egbert
@@ -218,29 +237,3 @@
 * Geromy
 * The Big Man
 * Barack Obana
-
-# Unsorted
-
-## B1
-
-* Vodka Mutini
-* Maplehoof
-* Serenity
-* Colonel Sassacre
-* Fedorafreak
-* Halley
-* Lil' Cal
-
-## A2
-
-* His Honorable Tyranny
-* The Imperial Drone
-
-## Other
-
-* Ms Paint
-* Andrew Hussie
-* MSPA Reader
-* Rufio
-* Command prompt
-* Other (canon)
