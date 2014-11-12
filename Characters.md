@@ -67,6 +67,13 @@
 * Crocodile
 * Iguana
 
+## Robots
+
+* Brobot
+* Lil' Seb
+* Sawtooth
+* Squarewave
+
 ## Trolls (post-scratch)
 
 * Aradia Megido (alive)
@@ -101,7 +108,7 @@
 * Gl'bgolyb
 * Pyralspite
 
-## Ancestors
+## Ancestors (post-scratch)
 
 * The Handmaid
 * The Summoner
@@ -118,31 +125,7 @@
 * Orphaner Dualscar
 * Her Imperious Condescention
 
-# Unsorted
-
-## B1
-
-* Vodka Mutini
-* Maplehoof
-* Serenity
-* Colonel Sassacre
-* Fedorafreak
-* Halley
-* Lil' Cal
-
-## B2
-
-* Brobot
-* Lil' Seb
-* Sawtooth
-* Squarewave
-
-## A2
-
-* His Honorable Tyranny
-* The Imperial Drone
-
-## A1
+## Trolls (pre-scratch)
 
 * Damara Megido
 * Rufioh Nitram
@@ -156,6 +139,9 @@
 * Kurloz Makara
 * Cronus Ampora
 * Meenah Peixes
+
+## Ancestors (pre-scratch)
+
 * Pre-scratch Aradia Megido
 * Pre-scratch Tavros Nitram
 * Pre-scratch Sollux Captor
@@ -169,12 +155,15 @@
 * Pre-scratch Eridan Ampora
 * Pre-scratch Feferi Peixes
 
-## Other
+## Midnight Crew
 
 * Spades Slick
 * Clubs Deuce
 * Diamonds Droog
 * Hearts Boxcars
+
+## The Felt
+
 * Lord English
 * Doc Scratch
 * Itchy
@@ -192,19 +181,19 @@
 * Biscuits
 * Quarters
 * Cans
+
+## Cherubs
+
 * Calliope
 * Caliborn
-* Ms Paint
-* Andrew Hussie
-* MSPA Reader
-* Rufio
-* Command prompt
+
+## Original characters
+
 * OC - Fankid
 * OC - Fantroll
 * OC - Fancherub
 * OC - Fansquiddle
 * OC - Other
-* Other (canon)
 
 ## Problem Sleuth
 
@@ -229,3 +218,29 @@
 * Geromy
 * The Big Man
 * Barack Obana
+
+# Unsorted
+
+## B1
+
+* Vodka Mutini
+* Maplehoof
+* Serenity
+* Colonel Sassacre
+* Fedorafreak
+* Halley
+* Lil' Cal
+
+## A2
+
+* His Honorable Tyranny
+* The Imperial Drone
+
+## Other
+
+* Ms Paint
+* Andrew Hussie
+* MSPA Reader
+* Rufio
+* Command prompt
+* Other (canon)
