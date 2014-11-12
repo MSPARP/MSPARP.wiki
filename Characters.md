@@ -4,6 +4,11 @@
 * Rose Lalonde
 * Dave Strider
 * Jade Harley
+* Jane Crocker
+* Roxy Lalonde
+* Dirk Strider
+* Lil' Hal/AR
+* Jake English
 
 ## Guardians
 
@@ -13,6 +18,12 @@
 * Bro Strider
 * Grandpa Harley
 * Bec
+* Dad Crocker
+* Poppop Crocker
+* Post-scratch Rose Lalonde
+* Post-scratch Dave Strider
+* Grandma English
+* God Cat
 
 ## Exiles
 
@@ -36,53 +47,30 @@
 
 ## Sprites
 
+* Nannasprite
+* Jaspersprite
+* Davesprite
+* Jadesprite
+* Tavrisprite
+* Fefetasprite
+* Erisolsprite
+* Arquiusprite
+* Aradiasprite
 
-# Unsorted
+## Consorts
 
-## B1
 * Secret Wizard
 * Crumplehat
 * Casey
-* Vodka Mutini
-* Maplehoof
-* Serenity
-* Colonel Sassacre
-* Fedorafreak
-* Halley
-* Lil' Cal
 * Salamander
 * Turtle
 * Crocodile
 * Iguana
 
-## B2
-
-* Jane Crocker
-* Roxy Lalonde
-* Dirk Strider
-* Jake English
-* Dad Crocker
-* Poppop Crocker
-* Post-scratch Rose Lalonde
-* Post-scratch Dave Strider
-* Grandma English
-* God Cat
-* Tavrisprite
-* Fefetasprite
-* Erisolsprite
-* Equiusprite
-* Arquiusprite
-* Brobot
-* Autoresponder
-* Lil' Seb
-* Sawtooth
-* Squarewave
-
-## A2
+## Trolls (post-scratch)
 
 * Aradia Megido (alive)
 * Aradia Megido (dead)
-* Aradiasprite
 * Aradiabot
 * Tavros Nitram
 * Sollux Captor
@@ -96,6 +84,9 @@
 * Gamzee Makara (sober)
 * Eridan Ampora
 * Feferi Peixes
+
+## Lusii
+
 * Rammom
 * Tinkerbull
 * Bicyclops
@@ -108,8 +99,10 @@
 * Goatdad
 * Seahorsedad
 * Gl'bgolyb
-* Frogsprite
 * Pyralspite
+
+## Ancestors
+
 * The Handmaid
 * The Summoner
 * The Ψiioniic
@@ -124,6 +117,28 @@
 * The Grand Highblood
 * Orphaner Dualscar
 * Her Imperious Condescention
+
+# Unsorted
+
+## B1
+
+* Vodka Mutini
+* Maplehoof
+* Serenity
+* Colonel Sassacre
+* Fedorafreak
+* Halley
+* Lil' Cal
+
+## B2
+
+* Brobot
+* Lil' Seb
+* Sawtooth
+* Squarewave
+
+## A2
+
 * His Honorable Tyranny
 * The Imperial Drone
 
