@@ -95,6 +95,7 @@
 * Neophyte Redglare
 * Marquise Spinneret Mindfang
 * E%ecutor Darkleer
+* The Expatri8
 * The Grand Highblood
 * Orphaner Dualscar
 * Her Imperious Condescention
