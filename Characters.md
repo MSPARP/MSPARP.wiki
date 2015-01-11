@@ -26,14 +26,12 @@
 * Jane Crocker
 * Roxy Lalonde
 * Dirk Strider
-* Lil' Hal/AR
 * Jake English
 
 ## Trolls (post-scratch)
 
 * Aradia Megido (alive)
 * Aradia Megido (dead)
-* Aradiabot
 * Tavros Nitram
 * Sollux Captor
 * Karkat Vantas
@@ -42,7 +40,7 @@
 * Terezi Pyrope
 * Vriska Serket
 * Equius Zahhak
-* Gamzee Makara (stoned)
+* Gamzee Makara (sopor)
 * Gamzee Makara (sober)
 * Eridan Ampora
 * Feferi Peixes
@@ -190,6 +188,9 @@
 * Lil' Seb
 * Sawtooth
 * Squarewave
+* Lil' Hal/AR
+* Jadebot
+* Aradiabot
 
 ## Lusii
 
