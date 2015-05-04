@@ -120,6 +120,7 @@
 * Davesprite
 * Jadesprite
 * Tavrisprite
+* Tavrosprite
 * Fefetasprite
 * Erisolsprite
 * Arquiusprite
