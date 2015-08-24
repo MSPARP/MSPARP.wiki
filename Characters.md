@@ -126,6 +126,7 @@
 * Arquiusprite
 * Aradiasprite
 * Davepetasprite
+* Jasprosesprite 
 
 ## Exiles
 
