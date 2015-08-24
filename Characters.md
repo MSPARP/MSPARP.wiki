@@ -125,6 +125,7 @@
 * Erisolsprite
 * Arquiusprite
 * Aradiasprite
+* Davepetasprite
 
 ## Exiles
 
